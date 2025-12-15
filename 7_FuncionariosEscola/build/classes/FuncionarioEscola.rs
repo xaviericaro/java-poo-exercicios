@@ -1,0 +1,4 @@
+Professor
+TesteEscola
+FuncionarioEscola
+Coordenador

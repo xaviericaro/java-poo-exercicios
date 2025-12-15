@@ -1,0 +1,3 @@
+Disciplina
+DisciplinaPresencial
+DisciplinaOnline
