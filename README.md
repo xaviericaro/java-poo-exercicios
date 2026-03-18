@@ -6,7 +6,7 @@ Os exercícios abordam conceitos fundamentais da POO, utilizando exemplos simple
 
 ---
 
-## 🧠 Conteúdos abordados
+## Conteúdos abordados
 
 - Classes e Objetos
 - Herança
@@ -18,7 +18,7 @@ Os exercícios abordam conceitos fundamentais da POO, utilizando exemplos simple
 
 ---
 
-## 📚 Exercícios desenvolvidos
+## Exercícios desenvolvidos
 
 - Sistema de Pessoas e Alunos
 - Funcionários de Escola (Professor e Coordenador)
@@ -30,20 +30,19 @@ Os exercícios abordam conceitos fundamentais da POO, utilizando exemplos simple
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 - Java
 - IDE: NetBeans
 
 ---
 
-## 🚀 Objetivo
+## Objetivo
 
 Praticar e consolidar os conceitos de **Programação Orientada a Objetos**, servindo também como material de consulta e portfólio de estudos.
 
 ---
 
-## 👤 Autor
+## Autor
 
 Desenvolvido por **Ícaro Xavier**  
-Estudante de Desenvolvimento de Sistemas
